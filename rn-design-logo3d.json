@@ -1,0 +1,9 @@
+{
+  "svgPath": "rn-design.svg",
+  "svgFilename": "rn-design.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://rn-design.dk/upload_dir/pics/logo-rn.jpg"
+}
